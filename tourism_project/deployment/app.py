@@ -15,7 +15,7 @@ Enter the Details  and configuration data below to get a prediction.
 """)
 
 Age              = st.number_input(
-    "Age", min_value=18, max_value =100, Value=35, step=1)
+    "Age", min_value=18, max_value =100, value=35, step=1)
 CityTier         = st.selectbox(
     "CityTier", [1,2,3]
 )
